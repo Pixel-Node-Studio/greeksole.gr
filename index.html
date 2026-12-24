@@ -9,11 +9,8 @@
     <meta property="og:description" content="Greek Sole Eyewear — sunglasses inspired by Greece, rooted in Crete.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23000%22/><text x=%2250%22 y=%2270%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23fff%22>G</text></svg>">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/font-awesome/6.4.0/css/all.min.css">
+    <link href="assets/fonts/PlayfairDisplay-Montserrat.css" rel="stylesheet">
     <style>
         body {
             font-family: 'Montserrat', sans-serif;
@@ -24,7 +21,7 @@
             font-family: 'Playfair Display', serif;
         }
         .hero {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80');
+            background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.8)), url('assets/img/unsplash-1507525428034-b723cf961d3e-w2073.jpg');
             background-size: cover;
             background-position: center;
         }
@@ -53,6 +50,7 @@
             width: 100%;
         }
     </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body class="bg-white">
     <!-- Navigation -->
@@ -275,7 +273,7 @@
                     </div>
                     <div class="mt-10 w-full aspect-[4/3]">
                         <iframe 
-                          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3254.690453441046!2d25.132482975814682!3d35.33850754872466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x149a5a2eaccf0bf5%3A0x5a85c3addb97f951!2zzpTOsc65zrTOrM67zr_PhSAyNSwgzpfPgc6szrrOu861zrnOvyA3MTIgMDI!5e0!3m2!1sel!2sgr!4v1759999923479!5m2!1sel!2sgr" 
+                          data-consent-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3254.690453441046!2d25.132482975814682!3d35.33850754872466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x149a5a2eaccf0bf5%3A0x5a85c3addb97f951!2zzpTOsc65zrTOrM67zr_PhSAyNSwgzpfPgc6szrrOu861zrnOvyA3MTIgMDI!5e0!3m2!1sel!2sgr!4v1759999923479!5m2!1sel!2sgr" 
                           class="w-full h-full border-0" 
                           allowfullscreen="" 
                           loading="lazy" 
@@ -327,7 +325,7 @@
                             Pixel Node Studio
                         </a>
                     </p>
-                    <p>&copy; 2024 Greek Sole Eyewear - All rights reserved.</p>
+                    <p>&copy; <span data-year>2024</span> Greek Sole Eyewear - All rights reserved.</p>
                 </div>
             </div>
         </div>
@@ -356,5 +354,6 @@
             });
         });
     </script>
+<script src="assets/consent.js" defer></script>
 </body>
 </html>
